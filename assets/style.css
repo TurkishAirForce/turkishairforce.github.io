@@ -442,3 +442,4 @@ button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
 .ld-core::before{content:"";position:absolute;left:50%;top:40%;width:min(90vw,900px);aspect-ratio:1.6;transform:translate(-50%,-50%);background:radial-gradient(ellipse,rgba(124,92,255,.22),transparent 65%);animation:ldPulse 2.6s ease-in-out infinite;pointer-events:none;z-index:-1}
 @keyframes ldPulse{50%{opacity:.6;transform:translate(-50%,-50%) scale(1.08)}}
 .nav-btn[hidden]{display:none}
+.mq-wrap{overflow:hidden;padding:24px 0;position:relative;z-index:1}.mq-wrap .marquee{margin:0 -3vw}
