@@ -198,6 +198,12 @@ function cardHtml(g){
       </div>
     </div>`;
 }
+const sheetCache = new Map();
+function preloadSheet(s){
+  if (sheetCache.has(s)) return;
+  const im = new Image(); im.decoding = "async"; im.src = `covers/c${s}.jpg${V}`;
+  sheetCache.set(s, im);
+}
 function addCards(list, from){
   const grid = $("#grid"), frag = document.createDocumentFragment();
   list.slice(from, shown).forEach((g,i) => {
@@ -207,6 +213,8 @@ function addCards(list, from){
     frag.appendChild(c);
   });
   grid.appendChild(frag);
+  // bu kartların kapak sayfalarını ve sıradaki partininkini şimdiden indir (aşağı inince koyu kutu görünmesin)
+  list.slice(from, shown + 48).forEach(g => preloadSheet(g.c[0]));
   $$("#grid .card:not(.in)").forEach(c => reveal.observe(c));
   $(".more-wrap").classList.toggle("hide", shown >= list.length);
   $("#moreBtn span").textContent = `Daha Fazla Göster (${list.length - Math.min(shown, list.length)} oyun daha)`;

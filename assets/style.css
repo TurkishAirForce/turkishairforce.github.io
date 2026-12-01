@@ -443,3 +443,15 @@ button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
 @keyframes ldPulse{50%{opacity:.6;transform:translate(-50%,-50%) scale(1.08)}}
 .nav-btn[hidden]{display:none}
 .mq-wrap{overflow:hidden;padding:24px 0;position:relative;z-index:1}.mq-wrap .marquee{margin:0 -3vw}
+/* logo */
+img.brand-mark{width:42px;height:42px;padding:0;border-radius:0;background:none;box-shadow:none;filter:drop-shadow(0 0 10px rgba(0,229,255,.45))}
+/* telefonda dokunulan kart karanlık kalmasın: üzerine gelme efektleri sadece fareli cihazlarda */
+@media (hover:none){
+  .card:hover .cv,.card .cv{transform:scale(1.02);filter:none}
+  .card:hover .card-inner{box-shadow:0 10px 30px rgba(0,0,0,.4)}
+  .card:hover::before{opacity:0;animation:none}
+  .card:hover .card-glare{opacity:0}
+  .card:hover .card-inner::after{transform:translateX(-100%);transition:none}
+}
+/* istatistik kartları animasyon olmasa da görünsün */
+.stat{animation:popIn .9s var(--ease) 1.2s forwards}
