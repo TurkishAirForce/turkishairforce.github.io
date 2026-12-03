@@ -30,7 +30,7 @@
 <!-- yazı tipleri sayfayı bekletmeden yüklenir -->
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Inter:wght@400;600;800&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Inter:wght@400;600;800&display=swap"></noscript>
-<link rel="preload" href="d/i.11f213ae0e.json" as="fetch" type="application/json" crossorigin>
+<link rel="preload" href="d/i.9edff4f903.json" as="fetch" type="application/json" crossorigin>
 <link rel="preload" as="image" type="image/avif" href="i/h/632470.ca3be1cb10-800.avif" media="(max-width:799px)" fetchpriority="high">
 <link rel="preload" as="image" type="image/avif" href="i/h/632470.ca3be1cb10-1600.avif" media="(min-width:800px)" fetchpriority="high">
 <script>
@@ -462,6 +462,15 @@ html.intro-seen #loader,html.intro-seen #introCanvas{display:none!important}
 .hero-dots button{height:25px;padding:10px 0;background-clip:content-box;box-sizing:border-box}
 .hero-dots button.on::after{top:10px;height:5px}
 .hero-dots{gap:6px}
+.intro-skip{opacity:1!important;animation:none!important}
+.hero-dots button{--px:0px;padding:10px var(--px)}
+.hero-dots button.on::after{left:var(--px);right:var(--px);width:auto;transform-origin:left;animation:fillx 7s linear forwards}
+@keyframes fillx{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (max-width:600px){
+.hero-dots{gap:4px}
+.hero-dots button{--px:5px;width:24px}
+.hero-dots button.on{width:50px}
+}
 </style>
 </head>
 <body>
@@ -626,7 +635,7 @@ html.intro-seen #loader,html.intro-seen #introCanvas{display:none!important}
 
 <div class="toast" id="toast"></div>
 
-<script>window.SV = { idx: "d/i.11f213ae0e.json" };</script>
+<script>window.SV = { idx: "d/i.9edff4f903.json" };</script>
 <script src="a/intro.f0390ebb15.js"></script>
 <script src="a/app.571bb9b736.js" defer></script>
 </body>
