@@ -211,7 +211,7 @@ function cardHtml(g){
       <div class="cv"></div><div class="pv"></div>
       <div class="card-glare"></div>
       <div class="card-info">
-        <h4>${esc(g.name)}</h4>
+        <h3 class="ci-title">${esc(g.name)}</h3>
         <div class="row">${g.genres.slice(0,2).map(x=>`<span class="tag">${esc(x)}</span>`).join("")}${g.year?`<span class="tag">${g.year}</span>`:""}</div>
         <div class="card-play">▶ Detaylar${g.vid ? " • Videolu" : ""}</div>
       </div>
